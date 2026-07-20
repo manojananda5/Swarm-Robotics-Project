@@ -1,7 +1,7 @@
 # Swarm Robotics Project
 
 ## Overview
-This project is a **multi-robot swarm system** designed for autonomous object search, pickup, and delivery inside a defined arena. It combines **search bots**, **gripper bots**, **MQTT communication**, a **Streamlit-based HMI dashboard**, and **A*-based path planning** to coordinate tasks in real time.
+This project is a **multi-robot swarm system** designed for autonomous object search, pickup, and delivery inside a defined arena. It combines **search bots**, **gripper bots**, **MQTT communication**, a **Streamlit-based HMI dashboard**, and **A\*-based path planning** to coordinate tasks in real time.
 
 ## Project Contributors
 - Manoj Ananda
